@@ -1,0 +1,1 @@
+nơi tải sổ từ vựng: https://freedict.org/downloads/?utm_source=chatgpt.com

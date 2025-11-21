@@ -1,0 +1,8 @@
+node_modules/
+JMdict_english/
+.env
+dist/
+build/
+.DS_Store
+dict.db
+dict.json
